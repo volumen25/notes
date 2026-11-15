@@ -4,8 +4,17 @@
 <title>Volūmen</title>
 <link>https://notes.volumen.ca/</link>
 <description>Updates and notes from Volūmen</description>
-<lastBuildDate>Sat, 14 Nov 2026 21:22:05 +0000</lastBuildDate>
+<lastBuildDate>Sun, 15 Nov 2026 15:59:43 +0000</lastBuildDate>
 <atom:link href="https://notes.volumen.ca/rss.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Recording Dreams</title>
+<link>https://notes.volumen.ca/index.html#recording-dreams</link>
+<guid isPermaLink="false">recording-dreams</guid>
+<description>I had a wonderful dream. Seeing it and remembering it right after
+waking was a happy feeling. But then forgetting it left me with the
+opposite feeling: a deep sense of loss.</description>
+<pubDate>Sun, 15 Nov 2026 12:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Books</title>
 <link>https://notes.volumen.ca/index.html#books</link>
@@ -204,17 +213,6 @@ totally randomly. He is a composer, trumpet and piano player, born in
 neoclassical musician. His music videos blow us away. Simple melodies
 played softly on upright piano with its...</description>
 <pubDate>Tue, 14 Jul 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Chesterfield Avenue</title>
-<link>https://notes.volumen.ca/index.html#chesterfield-avenue</link>
-<guid isPermaLink="false">chesterfield-avenue</guid>
-<description>An early morning walk down Chesterfield Avenue, in the chilled air
-and along the uncrowded sidewalk, helped me find a signal in the
-everyday noise. Earliest memories from childhood came back to me as I
-discovered thought and attempted to control thinking at will. A thought,
-as a stream of...</description>
-<pubDate>Sat, 11 Jul 2026 12:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
