@@ -4,7 +4,7 @@
 <title>Volūmen</title>
 <link>https://notes.volumen.ca/</link>
 <description>Updates and notes from Volūmen</description>
-<lastBuildDate>Sun, 22 Nov 2026 17:38:14 +0000</lastBuildDate>
+<lastBuildDate>Sun, 22 Nov 2026 18:53:33 +0000</lastBuildDate>
 <atom:link href="https://notes.volumen.ca/rss.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>The Multiplier</title>
@@ -14,6 +14,17 @@
 rise, just as I do not worry about the future in general: it arrives
 soon enough.</description>
 <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Contentment</title>
+<link>https://notes.volumen.ca/index.html#contentment</link>
+<guid isPermaLink="false">contentment</guid>
+<description>Suffering is a constant; contentment is the art of not adding to it.
+It isn’t resignation but the deliberate choice to respond calmly, and
+like any skill, it improves with practice. You have power over your
+mind, not over outside events. Rehearse on the small annoyances, and the
+large ones will...</description>
+<pubDate>Sun, 22 Nov 2026 12:00:01 +0000</pubDate>
 </item>
 <item>
 <title>The Unix Philosophy of Everyday Life</title>
@@ -197,16 +208,6 @@ has the power to change...</description>
 gear: tone comes from the fingers, pick, guitar, and amp, while digital
 effects complement rather than replace the core sound.</description>
 <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Honne and Tatemae</title>
-<link>https://notes.volumen.ca/index.html#honne-and-tatemae</link>
-<guid isPermaLink="false">honne-and-tatemae</guid>
-<description>Honne and tatemae aren’t simply truth versus lie. They’re both real,
-but at different levels. Tatemae is socially acceptable, while honne is
-the unfiltered truth that emerges when you trust someone. Neither is
-fake.</description>
-<pubDate>Wed, 22 Jul 2026 12:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
