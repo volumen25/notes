@@ -4,8 +4,17 @@
 <title>Volūmen</title>
 <link>https://notes.volumen.ca/</link>
 <description>Updates and notes from Volūmen</description>
-<lastBuildDate>Tue, 17 Nov 2026 03:16:21 +0000</lastBuildDate>
+<lastBuildDate>Sun, 22 Nov 2026 15:14:46 +0000</lastBuildDate>
 <atom:link href="https://notes.volumen.ca/rss.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>The Multiplier</title>
+<link>https://notes.volumen.ca/index.html#the-multiplier</link>
+<guid isPermaLink="false">the-multiplier</guid>
+<description>I am cautiously optimistic about AI. I do not worry much about its
+rise, just as I do not worry about the future in general: it arrives
+soon enough.</description>
+<pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Maxims</title>
 <link>https://notes.volumen.ca/index.html#maxims</link>
@@ -198,17 +207,6 @@ beyond computer programs. It applies just as well to organizing time,
 schoolwork, or everyday life. The problem is always the same: left
 unattended, simple...</description>
 <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>The Tale of Kaho</title>
-<link>https://notes.volumen.ca/index.html#the-tale-of-kaho</link>
-<guid isPermaLink="false">the-tale-of-kaho</guid>
-<description>Murakami’s latest novel, “The Tale of Kaho,” was released on July 3,
-2026, by Shichosha. It’s his 16th novel and marks his first in three
-years since “The City and Its Uncertain Walls” (Murakami, 2024). “The
-Tale of Kaho” expands on four interconnected short stories that were
-first serialized in...</description>
-<pubDate>Wed, 15 Jul 2026 12:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
