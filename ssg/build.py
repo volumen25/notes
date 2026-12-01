@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import os
+import filecmp
 import shutil
 from pathlib import Path
 import yaml
@@ -45,6 +46,26 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
 # ----------------------------
+# Bibliography sync (vault is the source of truth)
+# ----------------------------
+REFS_SRC = Path.home() / "obsidian/refs.json"
+REFS_DEST = ASSETS_DIR / "refs.json"
+
+
+def sync_refs() -> None:
+    if not REFS_SRC.exists():
+        logging.warning(f"Bibliography source not found: {REFS_SRC}")
+        return
+    # Compare contents, not mtimes: a manual copy of an older file would
+    # carry a newer mtime and never be refreshed.
+    if REFS_DEST.exists() and filecmp.cmp(REFS_SRC, REFS_DEST, shallow=False):
+        console.log("[dim]refs.json already up to date.[/]")
+        return
+    shutil.copy2(REFS_SRC, REFS_DEST)
+    console.log(f"[green]✓[/] Copied [dim]refs.json[/] → [cyan]{REFS_DEST}[/]")
+
+
+# ----------------------------
 # Git pull (sync before build)
 # ----------------------------
 def git_pull() -> None:
@@ -70,7 +91,11 @@ def git_commit(output_dir: Path, message: str = None) -> None:
         message = f"build: regenerate site {datetime.now().strftime('%Y-%m-%d %H:%M')}"
 
     try:
-        subprocess.run(["git", "add", str(output_dir)], check=True, capture_output=True)
+        subprocess.run(
+            ["git", "add", str(output_dir), str(REFS_DEST)],
+            check=True,
+            capture_output=True,
+        )
 
         status = subprocess.run(["git", "diff", "--cached", "--quiet"], capture_output=True)
         if status.returncode == 0:
@@ -172,6 +197,9 @@ def generate():
     console.log(
         f"[green]{copied}[/] copied, [dim]{skipped}[/] skipped from source directory."
     )
+
+    # === Sync bibliography from vault ===
+    sync_refs()
 
     # === HTML Parser to extract text from 2nd <p> tag ===
     class TextExtractor(HTMLParser):
