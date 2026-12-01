@@ -4,8 +4,17 @@
 <title>Volūmen</title>
 <link>https://notes.volumen.ca/</link>
 <description>Updates and notes from Volūmen</description>
-<lastBuildDate>Sun, 29 Nov 2026 17:32:07 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 11:51:58 +0000</lastBuildDate>
 <atom:link href="https://notes.volumen.ca/rss.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Mixtapes</title>
+<link>https://notes.volumen.ca/index.html#mixtapes</link>
+<guid isPermaLink="false">mixtapes</guid>
+<description>Mixtapes were gifts I gave to friends and to myself way back when LPs
+were the standard way of listening to music, a kind of personalized
+greatest hits.</description>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Deal</title>
 <link>https://notes.volumen.ca/index.html#deal</link>
@@ -198,17 +207,6 @@ it describes a fabricated tongue intentionally engineered to restrict
 thought and cognitive ability. Orwell’s system worked by altering
 existing words,...</description>
 <pubDate>Thu, 30 Jul 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>The Wrong Problem</title>
-<link>https://notes.volumen.ca/index.html#the-wrong-problem</link>
-<guid isPermaLink="false">the-wrong-problem</guid>
-<description>Most people don’t understand how computers work or know how to
-harness computing to solve problems, which limits their personal use.
-Computers are mainly communication tools to them since the advent of
-social media platforms and mobile computing devices, but generative AI
-has the power to change...</description>
-<pubDate>Mon, 27 Jul 2026 12:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
