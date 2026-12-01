@@ -480,6 +480,13 @@ def generate():
     console.log(f"[green]✓[/] Page generated → [cyan]{CONFIG['final_html']}[/]")
 
     # === Generate RSS feed ===
+    # Use the newest post's date, not the current time, so the feed (and the
+    # git commit) only changes when content changes.
+    last_build = (
+        fragment_meta_pairs[0][1][2]
+        if fragment_meta_pairs
+        else datetime.now(timezone.utc)
+    )
     pub_dates_used = set()
     with open(CONFIG["rss_file"], "w", encoding="utf-8") as rss:
         rss.write('<?xml version="1.0" encoding="UTF-8" ?>\n')
@@ -489,9 +496,7 @@ def generate():
         rss.write(f'<title>{CONFIG["title"]}</title>\n')
         rss.write(f'<link>{CONFIG["site_url"]}</link>\n')
         rss.write(f'<description>{CONFIG["rss_description"]}</description>\n')
-        rss.write(
-            f"<lastBuildDate>{format_datetime(datetime.now(timezone.utc))}</lastBuildDate>\n"
-        )
+        rss.write(f"<lastBuildDate>{format_datetime(last_build)}</lastBuildDate>\n")
         rss.write(
             f'<atom:link href="{CONFIG["site_url"]}rss.xml" rel="self" type="application/rss+xml" />\n'
         )
