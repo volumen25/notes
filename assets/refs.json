@@ -5738,5 +5738,57 @@
 				]
 			]
 		}
+	},
+	{
+		"id": "coSteamItsGeneration2015",
+		"type": "book",
+		"abstract": "The 42nd edition of Steam continues its use of both English or U.S. Customary System (USCS) units along with the Systeme International d'Unites (SI). English units are the primary system used with SI provided as secondary units in parentheses. In some instances, SI units alone have been provided where these units are common usage. In selected figures and table where dual units could detract from clarity (logarithmic scales, for example), SI conversions are provided within the figure titles or as a table footnote.",
+		"citation-key": "coSteamItsGeneration2015",
+		"ISBN": "978-0-9634570-2-8",
+		"language": "English",
+		"publisher": "The Babcock & Wilcox Co.",
+		"publisher-place": "Charlotte, North Carolina",
+		"source": "Amazon",
+		"title": "Steam : Its Generation and Use, 42nd Editon",
+		"title-short": "Steam",
+		"author": [
+			{
+				"family": "Co",
+				"given": "The Babcock & Wilcox"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2015"
+				]
+			]
+		}
+	},
+	{
+		"id": "perlakBerkleeGuitarTheory2023",
+		"type": "book",
+		"abstract": "Master the language of music through your guitar with Berklee Guitar Theory, the definitive guide developed by the Berklee Guitar Department and curated by Dr. Kim Perlak. Designed for both beginners and intermediate guitarists, this book connects essential music theory directly to the fretboard, helping players build true understanding alongside technique. Its perfect for students, adult learners, and teachers seeking a structured approach to theory and application.Whats Inside: Each chapter covers intervals, scales, chord construction, and harmonic function through real-world guitar exercises. Youll explore how chords and scales interconnect across the neck, making it easier to visualize musical ideas and play with intention. Step-by-step examples in multiple genres strengthen soloing, composition, and improvisation skills on both acoustic and electric guitar. The books layout promotes steady progression and long-term growth through clear explanations and practical exercises.Why It Matters: This method helps guitarists master fretboard logic while deepening their understanding of harmony and structure. By applying theory directly to music-making, players learn to think and sound like musiciansnot just imitators. It improves rhythm, reading, tone control, and phrasing, fostering a more confident, expressive performance style that works in any setting.Ideal for teachers and lifelong learners, Berklee Guitar Theory is a valuable studio or classroom resource and a thoughtful gift for anyone ready to take their guitar playing to the next level. With Berklees proven teaching system, this book bridges knowledge and creativity, inspiring musicians to play smarter and sound better.",
+		"citation-key": "perlakBerkleeGuitarTheory2023",
+		"ISBN": "978-0-87639-218-8",
+		"language": "English",
+		"number-of-pages": "120",
+		"publisher": "Berklee Press Publications",
+		"publisher-place": "Boston",
+		"source": "Amazon",
+		"title": "Berklee Guitar Theory | Music Theory for Guitarists with Scales, Chords, and Harmony | Guitar Sheet Music and Fretboard Exercises for Beginners and Intermediate Players | Learn Modern Guitar Logic",
+		"editor": [
+			{
+				"family": "Perlak",
+				"given": "Dr Kim"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2023"
+				]
+			]
+		}
 	}
 ]
