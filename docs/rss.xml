@@ -4,8 +4,18 @@
 <title>Volūmen</title>
 <link>https://notes.volumen.ca/</link>
 <description>Updates and notes from Volūmen</description>
-<lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0000</lastBuildDate>
 <atom:link href="https://notes.volumen.ca/rss.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Recalibrating</title>
+<link>https://notes.volumen.ca/index.html#recalibrating</link>
+<guid isPermaLink="false">recalibrating</guid>
+<description>I feel tired and adrift; perhaps the semester, and maybe the whole
+year, has taken its toll. I also had a wonderful streak from mid-April,
+which I shouldn’t forget. Nevertheless, I’m probably a little worn out
+and need to regenerate and recalibrate for health, work, and music.</description>
+<pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Weight and Habit Reset</title>
 <link>https://notes.volumen.ca/index.html#weight-and-habit-reset</link>
@@ -193,17 +203,6 @@ too focused on work. No grand plan, no strong drive, no passion. Only
 simple days, a plain work life, the repetition of small things with
 discipline, the...</description>
 <pubDate>Thu, 13 Aug 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Boxes We Keep</title>
-<link>https://notes.volumen.ca/index.html#boxes-we-keep</link>
-<guid isPermaLink="false">boxes-we-keep</guid>
-<description>Early mornings have a special gift for me. The break of dawn
-illuminates the invisible in what should be obvious: I can see that
-daily life is full of maintenance work. While that work is necessary, it
-often feels more like fixing things than living a simple, healthy,
-content baseline life. Yet...</description>
-<pubDate>Tue, 04 Aug 2026 12:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
